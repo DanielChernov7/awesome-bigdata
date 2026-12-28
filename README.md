@@ -549,6 +549,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 * [YCSB](https://github.com/brianfrankcooper/YCSB) - Yahoo! Cloud Serving Benchmark
 * [TailBench](https://tailbench.csail.mit.edu/) - TailBench: A Benchmark Suite and Evaluation Methodology for Latency-Critical Applications
 * [SProBench](https://github.com/apurvkulkarni7/SProBench) - SProBench: Stream Processing Benchmark for High Performance Computing
+* [vps-benchmark](https://github.com/DanielChernov7/vps-benchmark) - Open-source sysbench and fio benchmark dataset and scripts comparing cloud VPS instances.
 
 
 ## Security
